@@ -12,5 +12,6 @@ Sürümler: [3.4.0](../../releases/latest)
 - Windows 32 bit: `HuDopl_3.4.0_windows32.zip`
 - Linux: `HuDopl_3.4.0_linux64.tar.gz`
 - ![huDoPl tanıtım2](HuDopl_reklam_dikey.gif)
+- hadi şimdi sende indir!
 ![huDoPl tanıtım2](HuDopl_uzay_dikey.gif)
 ## Hızlı başlangıç
